@@ -1,0 +1,6 @@
+# This simulates the backend database table for all users
+users_db = [
+    {
+        "user_id": 
+    }
+]
